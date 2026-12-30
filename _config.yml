@@ -1,0 +1,22 @@
+title: 丹渓心法 原文
+description: 元の朱震亨（丹渓）の説を門人がまとめ、明の程充が校訂した『丹渓心法』の原文（電子テキストを刊本で確かめて補い・訂正したもの）と、校異・校訂・挿入の注（全1348単位）。訳はまだない
+lang: ja
+has_ja: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE

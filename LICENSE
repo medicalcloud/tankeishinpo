@@ -1,0 +1,43 @@
+丹渓心法（朱震亨）原文
+Copyright (c) 2026 Hideaki Takata
+
+1. 古典の文（Classical texts）
+
+朱震亨（丹渓）の説を門人がまとめた『丹渓心法』の本文・序・附録、照合に用いた刊本
+（国立公文書館内閣文庫の重訂本・古今医統正脈全書本）と電子テキストの文は、パブリックドメインである。
+
+The classical texts (the Danxi xinfa, its prefaces and appendices, and the
+texts of the printed editions and transcriptions used for collation) are in
+the public domain.
+
+2. このプロジェクトで新しく書いたもの（New material）
+
+校異・校訂・挿入などの注の説明、YAML の情報など、
+このプロジェクトで（LLM〔Claude〕を使って）新しく作成したものは、
+クリエイティブ・コモンズ 表示-継承 4.0 国際 ライセンス（CC BY-SA 4.0）で提供する。
+
+Textual notes, metadata, and other material newly created for this
+project (with the help of an LLM, Claude) are licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+  https://creativecommons.org/licenses/by-sa/4.0/
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode （法的な条文 / legal code）
+
+利用するときは、出典として次を示すこと。
+When using this material, please give attribution as follows:
+
+  丹渓心法（朱震亨）原文（Hideaki Takata）
+  https://github.com/medicalcloud/tankeishinpo
+
+改変したものを配布するときは、同じ CC BY-SA 4.0（またはその互換ライセンス）で提供すること。
+If you remix, transform, or build upon the material, you must distribute
+your contributions under the same license (CC BY-SA 4.0) or a compatible one.
+
+3. 免責（Disclaimer）
+
+注釈の説明は LLM を使って作成したものであり、誤りがありうる。
+医療上の判断の根拠にはしないこと。本資料は無保証で提供する。
+
+The notes were produced with the help of an LLM and may contain errors.
+They are not medical advice. This material is provided "as is", without
+warranty of any kind.
